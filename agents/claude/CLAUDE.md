@@ -216,6 +216,7 @@ The credentials you use live in the personal account's `Agent` vault, which you 
 1Password treats every Bash call as a new terminal session, so the app sign-in would ask me for Touch ID on each one; the service account never asks.
 Read it with `op-agent`, which is `op` run with the service account's token from the login Keychain entry `op-service-account-claude`, as in `op-agent read 'op://Agent/<item>/<field>'`.
 `op-agent` sees only the `Agent` vault, ignores `--account`, and cannot write.
+A service account refuses any item lookup that names no vault, so `op-agent item get` needs `--vault Agent` even with an item ID; `op-agent read` carries the vault in its `op://` path.
 A service account can never be granted the Private vault, so a credential you need without prompting has to be moved into `Agent` with `op item move`.
 
 Where the session runs decides where 1Password is read.

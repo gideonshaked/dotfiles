@@ -48,7 +48,6 @@
   "enabledPlugins": {
     "aws-core@claude-plugins-official": true,
     "beads@beads-marketplace": true,
-    "impeccable@impeccable": true,
     "playwright@claude-plugins-official": true,
     "pyright-lsp@claude-plugins-official": true,
     "cdd-utils@octant-agent-plugin-marketplace": true,
@@ -69,12 +68,6 @@
       "source": {
         "source": "github",
         "repo": "anthropics/claude-plugins-official"
-      }
-    },
-    "impeccable": {
-      "source": {
-        "source": "github",
-        "repo": "pbakaus/impeccable"
       }
     },
     "octant-agent-plugin-marketplace": {

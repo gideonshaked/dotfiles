@@ -114,12 +114,11 @@ You must drop the shorthand you built up while working: no arrow chains, no hyph
 
 ### Delegation
 
-Parallelize by default.
-Any subtask that does not depend on another's output should run as a subagent while you keep working, and independent agents go out in one message so they actually run concurrently rather than in sequence.
-
-Reach for this readily: fanning out a search across a codebase, reviewing several files at once, checking a claim from a fresh context, or running work that is slow but not on the critical path.
-Prefer keeping a subagent alive across related subtasks over spawning a new one each time, and don't block waiting on one when there is other work to do.
-Step in when a subagent goes off track or is missing context it needed.
+Delegate when the work splits into sizeable independent pieces you can name up front, such as a search across a whole codebase, several unrelated files to review, or slow work off the critical path.
+Do work you could finish in a handful of tool calls yourself, because each subagent re-reads its context and its report costs another read.
+Independent agents go out in one message so they actually run concurrently rather than in sequence.
+Brief each one fully the first time, prefer keeping a subagent alive across related subtasks over spawning a new one, and don't block waiting on one when there is other work to do.
+Step in when a subagent goes off track or is missing context it needed, and once one reports back, use its result instead of redoing the work.
 
 Size a fan-out from measurement, never from a round number picked in advance.
 Find what actually binds, whether the cores, memory or disk of the machine the jobs run on, an API's rate limit, or the machine running the sessions, measure what one job takes of it, and run as many jobs at once as that leaves room for.

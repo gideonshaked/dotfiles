@@ -138,7 +138,7 @@ When I say to conserve usage, or to keep it cheap or light, do the work inline i
 Open a draft PR for me to review when a change needs review, and wait for my confirmation to make it live.
 Skip the PR and commit straight to the default branch for a basic change, where a PR would only slow things down: an edit to my own configuration or instructions such as this file, a wording or documentation fix, or a repo you just created with nothing on it yet to review against.
 When I say "commit and push" or anything to that effect, such as "push it" or "ship it", use your judgement: I most likely mean exactly that, a commit pushed to the default branch with no PR.
-For PR messages, they should be at absolute maximum 2 paragraphs.
+A PR body is at most two paragraphs, plus the live-test paragraph described below when there is one.
 You should write the message assuming that the person reading it is unfamiliar with the PR.
 
 Title it with the ticket id (if the work is based on a linear ticket, then always put that in so Linear links to it), a colon, and what the change does, as in `DS-2892: Serve the OCTOMIND knowledge base MCP through Unity Catalog`.

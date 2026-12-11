@@ -1,0 +1,23 @@
+#!/bin/bash
+# Rewrite a draft with the local humanizer model. Takes the same arguments as hz.
+# The server is started only for the length of this call and stopped after,
+# because the model holds about 10 GB of a 16 GB machine while loaded.
+set -euo pipefail
+
+model=~/.local/share/humanizer/humanizer-12b-Q4_K_M.gguf
+url=http://127.0.0.1:18080
+log="${TMPDIR:-/tmp}/humanizer-server.log"
+
+if ! curl -sf "$url/health" >/dev/null; then
+    # -np 1 keeps the whole 8192-token context for one request; newer builds
+    # otherwise split it across parallel slots and long pieces get truncated.
+    llama-server -m "$model" -c 8192 -np 1 -ngl 99 --host 127.0.0.1 --port 18080 >"$log" 2>&1 &
+    server=$!
+    trap 'kill $server 2>/dev/null' EXIT
+    until curl -sf "$url/health" >/dev/null; do
+        kill -0 $server 2>/dev/null || { tail -20 "$log" >&2; exit 1; }
+        sleep 1
+    done
+fi
+
+hz --server "$url" "$@"

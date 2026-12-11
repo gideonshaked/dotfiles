@@ -126,7 +126,7 @@ Keep watching the limit while they run and adjust the number when it moves, rath
 The machine you are running on is always one of those limits, even when the work itself runs elsewhere: every session and subagent you launch takes its own memory and CPU here, and launching more than this machine can hold freezes it and kills every job at once.
 When the work needs more sessions than this machine can carry, run the sessions on a bigger machine rather than here.
 
-For verification specifically, a subagent starting from a clean context beats self-critique, because it cannot inherit the assumption that produced the bug.
+When I ask for a review or a second opinion, give it to a subagent starting from a clean context, because it cannot inherit the assumption that produced the bug.
 
 The exception is cost.
 When I say to conserve usage, or to keep it cheap or light, do the work inline instead.

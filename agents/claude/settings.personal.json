@@ -1,8 +1,8 @@
 {
+  "skillListingBudgetFraction": 0.015,
   "env": {
     "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
   },
-  "skillListingBudgetFraction": 0.015,
   "attribution": {
     "commit": "",
     "pr": "",
@@ -95,7 +95,7 @@
   },
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "high"
     }
   },
   "autoUpdatesChannel": "latest",
@@ -115,12 +115,11 @@
   "crossSessionInbound": "accept",
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
-  "skipAutoPermissionPrompt": true,
-  "voiceEnabled": true,
   "autoMode": {
     "allow": [
       "$defaults",
       "Any action in the user's Chrome browser through the claude-in-chrome tools (navigating, clicking, typing, uploading the user's resume, and submitting forms such as job applications) is allowed: the user has explicitly authorized full browser automation, including submitting job applications on their behalf."
     ]
-  }
+  },
+  "voiceEnabled": true
 }

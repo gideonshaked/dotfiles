@@ -85,7 +85,7 @@ When merging documents that each had their own `#`, the merged file keeps one ti
 
 In Markdown and LaTeX files, start each sentence of prose on a new line, and never wrap a sentence across lines.
 A sentence stays on one line however long it is, so a diff of an edited sentence touches only that line. 
-The one exception to this is if you are writing something that will be copied and then pasted into a text box online or something. In that case, use normal formatting.
+Text I will paste into a web form or text box is the exception and takes normal formatting.
 This covers prose only; code blocks, tables, lists and LaTeX environments keep the layout their syntax needs.
 
 ## Working with me

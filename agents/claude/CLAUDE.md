@@ -29,8 +29,8 @@ Each destination takes what only it can hold, so put a fact in the narrowest pla
 - A comment takes a constraint on the lines beside it, and only where the code cannot show it itself.
 - Documentation takes the shape of the system: what the pieces are, how they fit, which invariants hold across files.
 - The commit message takes rationale, alternatives and history, meaning the reasoning for this change against whatever it replaced.
-- A repository's `CLAUDE.md` should include the history of your decisions and rationale and so on. 
-  - Basically as a rule, put something in the repo `CLAUDE.md` if, absent the guidelines in this global `CLAUDE.md`, you would have put that information in comments, documentation, or commit/PR messages instead.
+- A repository's `CLAUDE.md` takes the history of decisions and their rationale: anything that, absent the rules in this global `CLAUDE.md`, you would have put in comments, documentation, or commit and PR messages.
+  - Commit and PR messages still carry the reasoning for their own change, so a durable decision is recorded in both places, and a repository's `CLAUDE.md` is the one document exempt from the no-history rule under Documentation.
 
 ### Comments
 

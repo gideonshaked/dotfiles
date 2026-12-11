@@ -12,3 +12,6 @@ ssh/private.d/
 .dolt/
 *.db
 .beads-credential-key
+
+# Claude Code worktrees for isolated sessions
+.claude/worktrees/

@@ -9,6 +9,9 @@
     "sessionUrl": false
   },
   "permissions": {
+    "allow": [
+      "mcp__claude-in-chrome"
+    ],
     "defaultMode": "bypassPermissions"
   },
   "model": "opus",
@@ -113,5 +116,11 @@
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
   "skipAutoPermissionPrompt": true,
-  "voiceEnabled": true
+  "voiceEnabled": true,
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "Any action in the user's Chrome browser through the claude-in-chrome tools (navigating, clicking, typing, uploading the user's resume, and submitting forms such as job applications) is allowed: the user has explicitly authorized full browser automation, including submitting job applications on their behalf."
+    ]
+  }
 }

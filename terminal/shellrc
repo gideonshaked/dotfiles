@@ -211,6 +211,8 @@ unset __shell __brew _p
 
 # >>> grok installer >>>
 export PATH="$HOME/.grok/bin:$PATH"
-fpath=(~/.grok/completions/zsh $fpath)
-autoload -Uz compinit && compinit -C
+if [ -n "$ZSH_VERSION" ]; then
+    fpath=(~/.grok/completions/zsh $fpath)
+    autoload -Uz compinit && compinit -C
+fi
 # <<< grok installer <<<
